@@ -1,6 +1,6 @@
 # ai-chatbot
 
-A Next.js chat app where Claude answers questions about H&M product data. The model calls tools (`getProductByArticleId`, `searchProducts`) that query a local SQLite database built from the H&M Kaggle dataset.
+A Next.js chat app built to learn the Claude API (conversation history, tool use) where Claude answers questions about H&M product data. The model calls tools (`getProductByArticleId`, `searchProducts`) that query a local SQLite database built from the H&M Kaggle dataset.
 
 Built with Next.js, TypeScript, Tailwind CSS, the Anthropic SDK, and better-sqlite3.
 
