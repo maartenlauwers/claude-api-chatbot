@@ -1,12 +1,15 @@
 import { MessageParam } from "@anthropic-ai/sdk/resources";
 
-const history: MessageParam[] = [];
-
 export const createConversationHistory = () => {
+    const messages: MessageParam[] = [];
 
     const append = (message: MessageParam) => {
-        history.push(message)
-    }
+        messages.push(message);
+    };
 
-    return { append, history }
-}
+    const clear = () => {
+        messages.length = 0;
+    };
+
+    return { append, clear, messages };
+};

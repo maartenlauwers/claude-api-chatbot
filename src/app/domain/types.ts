@@ -4,3 +4,11 @@ export type ConversationMessage = {
 }
 
 export type Conversation = ConversationMessage[]
+
+export type Product = {
+    article_id: number
+    product_code: number
+    name: string
+    type: string
+    color: string
+}

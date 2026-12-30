@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# We don't have redistribution rights for the Kaggle H&M dataset
+products_db.db
+articles.csv
